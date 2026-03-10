@@ -1,0 +1,7 @@
+{
+  "extension": ["ts"],
+  "loader": "tsx",
+  "require": "hardhat/register",
+  "timeout": 20000,
+  "exit": true
+}
