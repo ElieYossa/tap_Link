@@ -1,4 +1,4 @@
-# TapLink
+  # TapLink
 Smart IoT Water Distribution Infrastructure Powered by Blockchain
 
 ## Overview
@@ -107,11 +107,11 @@ The IoT module powers the physical TapLink devices.
 
 Each smart tap includes:
 
-- microcontroller (ESP32)
+- microcontroller (Atmega 328)
 - RFID reader
 - water flow sensor
 - solenoid valve
-- connectivity module (WiFi / LoRa / GSM)
+- connectivity module (LoRa )
 
 The device reads RFID cards, measures water flow, and communicates with the backend platform.
 
